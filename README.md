@@ -4,7 +4,9 @@ Real-time eye blink detection using Python and OpenCV.
 
 ## Project Overview
 
-This project detects eye blinks using computer vision techniques and Python. It uses facial landmark information to monitor eye movements and identify when a person blinks.
+This project is a real-time Eye Blink Detection System developed using Python and OpenCV. It uses a webcam to capture live video, detects facial landmarks, and monitors eye movements to identify and count eye blinks.
+
+The system uses the Eye Aspect Ratio (EAR) technique to determine whether the eyes are open or closed. When the EAR value falls below a predefined threshold for consecutive frames, a blink is registered.
 
 ## Technologies Used
 
