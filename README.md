@@ -34,8 +34,8 @@ When the EAR value falls below a predefined threshold, the eye is considered clo
 ```text
 Eye-Blink-Detection/
 │
-├── Eye_Blink_Detection.py
-├── Eye_Blink_Detection.ipynb
+├── app.py
+├── eye blink Detection.ipynb
 ├── requirements.txt
 └── README.md
 ```
@@ -51,7 +51,7 @@ pip install -r requirements.txt
 Run the Python application:
 
 ```bash
-python Eye_Blink_Detection.py
+python app.py
 ```
 
 ## Applications
